@@ -1,0 +1,13 @@
+epoch    1  train MSE 0.214219
+epoch   50  train MSE 0.054160
+epoch  100  train MSE 0.041184
+epoch  150  train MSE 0.034348
+epoch  200  train MSE 0.027526
+epoch  250  train MSE 0.021944
+epoch  300  train MSE 0.016800
+params=5264 latent=16 first_mse=0.214219 final_mse=0.016800
+held-out MSE=0.014427 PSNR=18.41 dB
+denoising: noisy MSE=0.052764 -> denoised MSE=0.017246 (67.3% better)
+anomaly MSE: normal=0.014427 random=0.186358 (12.9x) shuffled=0.124589
+latent interpolation: 5 steps, mean |delta| per step=0.1046
+preview written to /home/hatch/workspace/github-daily/neuron-daily/autoencoder-from-scratch/assets/preview.png

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autoencoder-from-scratch"
+version = "0.1.0"
+description = "Denoising and vanilla autoencoder from scratch in NumPy with manual backpropagation and Adam"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
